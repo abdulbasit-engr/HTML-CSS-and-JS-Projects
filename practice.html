@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventListener Practice</title>
+</head>
+
+<body>
+    <div>
+        <ul>
+            <li><img src="Glasses.jpg" class="button" width="80" id="glasses" alt=""></li>
+            <li><img src="thumb-1920-81575.jpg" class="button" width="80" id="thumb" alt=""></li>
+            <li><img src="Car.jpg" class="button" width="80" id="car" alt=""></li>
+            <li><img src="402235-cool-desktop-background-40-cool-wallpaper-to-download.jpg" class="button" width="80"
+                    id="cool" alt=""></li>
+        </ul>
+    </div>
+
+</body>
+<script>
+    const button = document.querySelectorAll('.button')
+    const body = document.querySelector('body')
+                button.forEach( function(button) {
+                    button.addEventListener('dblclick', function(e) {
+                        if (e.target.id === 'glasses') {
+                            body.style.backgroundImage = e.target.id
+                            
+                            console.log('clicked');
+                        }
+                    })
+                })
+   
+</script>
+
+</html>
